@@ -193,6 +193,10 @@ These are **estimates**, not real bill amounts. Real prices change by region and
 
 ![Workflow](docs/screenshots/workflow.png)
 
+#After Forget the EBS Volume On
+<img width="1204" height="632" alt="Screenshot 2026-12-21 at 10 47 09 PM" src="https://github.com/user-attachments/assets/e1e124db-cea0-418b-8616-00bba2161da7" />
+
+
 ## Author
 
 **Ritika**: DevOps and Cloud learner
